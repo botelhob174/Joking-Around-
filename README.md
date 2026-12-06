@@ -5,3 +5,4 @@ Then, the program pulls a joke at random from that category and displays it to t
 
 ##Videos
 - [Code Demo](https://youtu.be/zPvvUD8nmB8)
+- [Code Walkthrough](https://youtu.be/zSY_2Q5AHoY)
